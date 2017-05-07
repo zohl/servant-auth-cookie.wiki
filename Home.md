@@ -266,3 +266,12 @@ One of possible ways to defend from this attack would be like this:
 | `sk`         | Fixed-length sequence of random bytes.         | A key, that is used for additional security and integrity checks. <br><br> Got from `ServerKeySet` instance. |
 | `key`        | `hash sk (iv\|expiration)`                     | A key, that is used to encrypt the message. <br><br> The value is compared against `cipherKeySize` method of `Cipher`. Too long values are truncated, too short throw an exception. |
 |              | `_______________________________`              | |
+
+## References
+* ["A Secure Cookie Protocol"](http://www.cse.msu.edu/~alexliu/publications/Cookie/cookie.pdf)
+  paper by Alex Liu et al.
+* [client-session](https://hackage.haskell.org/package/clientsession),
+  framework-agnostic haskell library with similar concepts, by Michael
+  Snoyman.
+* [Session::Storage::Secure](http://search.cpan.org/~dagolden/Session-Storage-Secure-0.010/lib/Session/Storage/Secure.pm),
+  perl library with the same concepts, by David Golden.
