@@ -1,4 +1,4 @@
-**servant-auth-cookie** adds support for authentiation via cookies into
+**servant-auth-cookie** adds support for authentication via cookies into
 [servant](https://github.com/haskell-servant/servant) framework. It
 was inspired by Michael Snoyman's library
 [client-session](https://hackage.haskell.org/package/clientsession)
@@ -32,7 +32,7 @@ correct cookie is presented. For valid accounts see `usersDB` list in
 ## Getting started
 ### Session data
 To store and manipulate data in our cookies we need to define a
-datatype. We will use it to identify users and verify their authentity:
+datatype. We will use it to identify users and verify their authenticity:
 
 ```haskell
 data Account = Account
@@ -128,7 +128,7 @@ the cookies):
 
 ### Putting all together
 We still need to provide some additional parameters before we will be able to define the application.
-To avoid bloating this section, let's use the simpliest values:
+To avoid bloating this section, let's use the simplest values:
 
 ```haskell
 let settings = (def :: AuthCookieSettings) {acsCookieFlags = ["HttpOnly"]}
