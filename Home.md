@@ -224,7 +224,7 @@ The suggested solution in the paper is to involve SSL session key into
 encryption algorithm. However, it is not desirable for at least two
 reasons:
 * A `warp` application might be running behind a web-server,
-  which solely deals with ssl. In this case we will be unable to get
+  which solely deals with SSL. In this case we will be unable to get
   the session key.
 * The default behaviour for SSL connections in major browsers is to
   time out after
