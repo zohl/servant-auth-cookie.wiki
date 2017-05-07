@@ -248,7 +248,7 @@ One of possible ways to defend from this attack would be like this:
 * Fill it with random data at the login.
 * Update forms and urls in pages so they pass toked as parameter.
 * Write custom authentication handler that rejects request if token in
-  the request and token in the cookie differs.
+  the request and token in the cookie differ.
 
 ## Algorithm
 TODO
