@@ -13,7 +13,7 @@ The simplest case is when we do not want to change the key at all:
 ```
 That's it, nothing else is required!
 
-**Note: this is the only way to use server key for `servant < 0.9`**
+**Note: this is the only way to use server key with `servant < 0.9`**
 
 ## `RenewableKeySet`
 A key set of this type can mutate the server key and also keeps
