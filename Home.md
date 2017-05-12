@@ -34,7 +34,7 @@ correct cookie is presented. For valid accounts see `usersDB` list in
 * [Server keys management](Server-keys-management)
 * [Security considerations](Security-considerations)
 * [Protocol specification](Protocol-specification)
-
+* [Hackage documentation](https://hackage.haskell.org/package/servant-auth-cookie-0.5.0.2/docs/Servant-Server-Experimental-Auth-Cookie.html)
 
 ## References
 * ["A Secure Cookie Protocol"](http://www.cse.msu.edu/~alexliu/publications/Cookie/cookie.pdf)
