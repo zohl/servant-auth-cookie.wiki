@@ -36,4 +36,4 @@ Both `PersistentServerKey` and `RenewableKeySet` are instances of
 `ServerKeySet`. If neither of them provides desired functionality, you
 can directly create instance of `ServerKeySet`. It has only two
 methods to implement (`getKeys` and `removeKey`), hence doesn't put
-any strict restrictions on the implementation.
+any strict requirements on the implementation.
